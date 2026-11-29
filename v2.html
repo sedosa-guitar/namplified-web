@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Preview NAMplified V2 for macOS with Stereo Lead Delay, Studio Plate, the Wide Lead preset, and local NAM capture.">
+<meta name="description" content="Preview the new graphite and amber interface, Stereo Lead Delay, Studio Plate, Wide Lead, and local NAM capture in NAMplified V2 for macOS.">
 <title>NAMplified 2.0 — Preview</title>
-<link rel="icon" href="./assets/namplified-v2-icon.png" type="image/png">
+<link rel="icon" href="./assets/namplified-v2-graphite-icon.png" type="image/png">
 <link rel="stylesheet" href="./style.css?v=v2-preview">
-<link rel="stylesheet" href="./v2.css?v=capture-guide">
+<link rel="stylesheet" href="./v2.css?v=graphite-amber">
 </head>
 <body class="v2">
 <header class="wrap">
-  <a class="brand" href="./index.html"><img src="./assets/namplified-v2-icon.png" width="34" height="34" alt="">NAMplified</a>
+  <a class="brand" href="./index.html"><img src="./assets/namplified-v2-graphite-icon.png" width="34" height="34" alt="">NAMplified</a>
   <nav aria-label="Main navigation">
     <a href="./index.html">Home</a>
     <a href="./v2.html" aria-current="page">V2.0 Preview</a>
@@ -24,23 +24,27 @@
     <div>
       <p class="v2-label">In development</p>
       <h1 id="v2-title">NAMPLIFIED <span>2.0</span></h1>
-      <p class="v2-lede">Play through the new Stereo Lead Delay and Studio Plate, capture your own amp or pedal, and build a dual-amp rig with separate effects.</p>
+      <p class="v2-lede">Play the Wide Lead preset in the new graphite and amber interface. Capture your own gear or build a dual-amp rig with separate effects.</p>
       <a class="v2-jump" href="#whats-new">See what's new <span aria-hidden="true">↓</span></a>
     </div>
     <figure class="v2-capture">
-      <a href="./assets/namplified-v2-capture-layout.png"><img src="./assets/namplified-v2-capture-layout.png" width="1560" height="1480" alt="Create NAM Capture dialog grouped into hardware capture, local training, guitar DI comparison, and saving to your rig."></a>
-      <figcaption>The Create NAM Capture dialog in Standalone, from testing levels to loading the finished model into your rig.</figcaption>
+      <a href="./assets/namplified-v2-graphite-rig.png"><img src="./assets/namplified-v2-graphite-rig.png" width="1600" height="900" alt="NAMplified in graphite and amber with Wide Lead loaded and Amp 1 outlined in amber."></a>
+      <figcaption>Wide Lead in NAMplified V2, with Amp 1 selected.</figcaption>
     </figure>
   </section>
   <section class="v2-guide wrap" aria-labelledby="capture-guide-title">
-    <div>
-      <h2 id="capture-guide-title">How Create NAM works</h2>
-      <p>Open <strong>How it works</strong> in the capture dialog for a six-step illustrated guide. Follow the signal from your interface through your amp, preamp, or pedal, then record, train, and compare the capture with your own guitar DI.</p>
+    <h2 id="capture-guide-title">How Create NAM works</h2>
+    <p>Record and train a capture, then compare it with your gear using the same guitar DI. Open <strong>How it works</strong> for a six-step illustrated guide.</p>
+    <div class="v2-guide-images">
+      <figure class="v2-capture">
+        <a href="./assets/namplified-v2-graphite-capture.png"><img src="./assets/namplified-v2-graphite-capture.png" width="1560" height="1480" loading="lazy" alt="The Create NAM Capture dialog with sections for hardware capture, local training, DI comparison, and saving to your rig."></a>
+        <figcaption>The Create NAM Capture dialog in Standalone.</figcaption>
+      </figure>
+      <figure class="v2-capture">
+        <a href="./assets/namplified-v2-graphite-guide.png"><img src="./assets/namplified-v2-graphite-guide.png" width="720" height="530" loading="lazy" alt="The How Create NAM works guide showing interface output, gear, and interface input, with Previous and Next controls."></a>
+        <figcaption>Step one of the guide shows how to connect your gear.</figcaption>
+      </figure>
     </div>
-    <figure class="v2-capture">
-      <a href="./assets/namplified-v2-capture-guide.png"><img src="./assets/namplified-v2-capture-guide.png" width="1440" height="1060" loading="lazy" alt="Create NAM guide, step one of six, with a signal flow from interface output through gear to interface input and Previous and Next controls."></a>
-      <figcaption>Use Previous and Next to move through the steps at your own pace.</figcaption>
-    </figure>
   </section>
   <section class="v2-news wrap" id="whats-new" aria-labelledby="v2-news-title">
     <h2 id="v2-news-title">What's new in V2</h2>
@@ -53,7 +57,7 @@
       <article><h3>Loop on the beat</h3><p>Record freehand or choose 1, 2, or 4 bars. Set a tempo or sync to your DAW, with an optional count-in.</p></article>
       <article><h3>Save your dry take</h3><p>Export the dry guitar take from Amp &amp; IR Comparison as a WAV to keep working with it in your DAW.</p></article>
       <article><h3>Compare two rigs</h3><p>Use separate volume controls for Rig A and Rig B to match their levels while you listen to the same take.</p></article>
-      <article><h3>See what you're editing</h3><p>Find presets in the center of the toolbar. Larger blocks and a clear selection highlight make the active part of the chain easier to spot.</p></article>
+      <article><h3>See what you're editing</h3><p>Find presets in the center of the toolbar. Consistent line icons and a thin amber outline make the selected block easy to spot.</p></article>
     </div>
   </section>
 </main>
