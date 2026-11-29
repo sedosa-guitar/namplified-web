@@ -10,7 +10,7 @@
 
 .v2 header nav [aria-current] { color: var(--accent); }
 
-.v2-hero {
+.v2-hero, .v2-guide {
   display: grid;
   grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
   align-items: center;
@@ -26,6 +26,8 @@
 .v2-jump { display: inline-flex; gap: 12px; align-items: center; color: var(--accent); font-weight: 650; }
 .v2-jump:hover, .v2 footer a:hover { color: var(--text); }
 
+.v2-guide { border-top: 1px solid var(--line); padding-block: clamp(32px, 5vw, 64px); }
+.v2-guide p { max-width: 42ch; margin-top: 12px; }
 .v2-capture { min-width: 0; margin: 0; }
 .v2-capture img {
   border: 1px solid #61467d;
@@ -40,7 +42,7 @@
 .v2-features p { margin: 9px 0 0; }
 
 @media (max-width: 880px) {
-  .v2-hero { grid-template-columns: 1fr; }
+  .v2-hero, .v2-guide { grid-template-columns: 1fr; }
   .v2 h1 span { display: inline; font-size: 1em; }
   .v2-capture { max-width: 694px; }
   .v2-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
