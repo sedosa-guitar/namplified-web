@@ -54,3 +54,15 @@
   .v2 h1 span { display: block; }
   .v2-features { grid-template-columns: 1fr; }
 }
+
+.v2-trailer { padding-block: clamp(24px, 5vw, 56px) 0; }
+.v2-trailer h2 { margin: 0 0 12px; font-size: clamp(1.15rem, 3vw, 1.6rem); }
+.v2-trailer video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #0d0e0f;
+}
